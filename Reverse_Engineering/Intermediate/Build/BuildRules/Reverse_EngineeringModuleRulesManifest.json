@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\acer\\Desktop\\Projects\\Unreal\\UE5_ReverseEngineering\\Reverse_Engineering\\Source\\Reverse_Engineering\\Reverse_Engineering.Build.cs",
+		"C:\\Users\\acer\\Desktop\\Projects\\Unreal\\UE5_ReverseEngineering\\Reverse_Engineering\\Source\\Reverse_Engineering.Target.cs",
+		"C:\\Users\\acer\\Desktop\\Projects\\Unreal\\UE5_ReverseEngineering\\Reverse_Engineering\\Source\\Reverse_EngineeringEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

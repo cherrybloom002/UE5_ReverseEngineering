@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Reverse_Engineering",
+			"Path": "..\\Source\\Reverse_Engineering.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Reverse_EngineeringEditor",
+			"Path": "..\\Source\\Reverse_EngineeringEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
